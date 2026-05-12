@@ -104,6 +104,7 @@ Output displayed to user
 
 # 📂 Project Structure
 
+```bash
 CodeSphere-Learning-Management-System/
 │
 ├── Backend/
@@ -143,6 +144,7 @@ CodeSphere-Learning-Management-System/
 │   └── package-lock.json
 │
 └── .gitignore
+```
 
 ---
 
@@ -205,6 +207,8 @@ cd frontend
 npm run dev
 ```
 
+---
+
 # 🌟 Future Improvements
 
 * Contest system
@@ -239,8 +243,8 @@ This project is licensed under the MIT License.
 
 **Vishwesh Upadhyay**
 
-- GitHub: [Vishwesh2294](https://github.com/Vishwesh2294)
-- LinkedIn: [vishweshupadhyay](https://linkedin.com/in/vishweshupadhyay)
+* GitHub: [https://github.com/your-github](https://github.com/your-github)
+* LinkedIn: [https://linkedin.com/in/vishweshupadhyay](https://linkedin.com/in/vishweshupadhyay)
 
 ---
 
