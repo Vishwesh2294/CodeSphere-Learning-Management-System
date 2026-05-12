@@ -104,25 +104,45 @@ Output displayed to user
 
 # 📂 Project Structure
 
-```bash
 CodeSphere-Learning-Management-System/
 │
-├── frontend/
+├── Backend/
 │   ├── src/
-│   ├── components/
-│   ├── pages/
-│   └── redux/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   ├── Middleware/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── utils/
+│   │   └── index.js
+│   │
+│   ├── .env
+│   ├── package.json
+│   └── package-lock.json
 │
-├── backend/
-│   ├── controllers/
-│   ├── routes/
-│   ├── models/
-│   ├── middleware/
-│   └── config/
+├── Frontend/
+│   ├── public/
+│   ├── asset/
+│   ├── src/
+│   │   ├── api/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── data/
+│   │   ├── hooks/
+│   │   ├── pages/
+│   │   ├── store/
+│   │   ├── utils/
+│   │   ├── App.css
+│   │   ├── App.jsx
+│   │   ├── authSlice.js
+│   │   ├── index.css
+│   │   └── main.jsx
+│   │
+│   ├── .env
+│   ├── package.json
+│   └── package-lock.json
 │
-├── README.md
-└── package.json
-```
+└── .gitignore
 
 ---
 
